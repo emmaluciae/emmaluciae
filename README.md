@@ -15,13 +15,14 @@
         ✧ <b>About me:</b><br>
         &nbsp;&nbsp;&nbsp;♡ M.S. Applied Data Science student at the University of Chicago<br>
         &nbsp;&nbsp;&nbsp;♡ B.S. in Physics<br>
+        &nbsp;&nbsp;&nbsp;♡ Research Data Assistant at Future Edge Research<br>
         ✧ <b>Currently:</b><br>
-        &nbsp;&nbsp;&nbsp;♡ Working on a global biodiversity & ecosystem health Capstone<br>
-        &nbsp;&nbsp;&nbsp;♡ Studying MLOps and Inference Engineering<br>
+        &nbsp;&nbsp;&nbsp;♡ Researching waste-to-fuel solutions for sustainable transportation<br>
+        &nbsp;&nbsp;&nbsp;♡ Working on a global biodiversity &amp; ecosystem health Capstone<br>
         ✧ <b>Interests:</b><br>
-        &nbsp;&nbsp;&nbsp;♡ Data Analytics • Machine Learning • NLP<br>
+        &nbsp;&nbsp;&nbsp;♡ Data Analytics • Machine Learning • NLP • MLOps<br>
         ✧ <b>Beyond academics:</b><br>
-        &nbsp;&nbsp;&nbsp;♡ Small Competitive League of Legends esports player 🎮
+        &nbsp;&nbsp;&nbsp;♡ Competitive League of Legends esports player 🎮
       </td>
       <td align="center" valign="middle">
         <img src="./assets/dividero.gif?v=1" height="200" />
